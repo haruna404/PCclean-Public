@@ -22,7 +22,7 @@ Find what slows your games down — and fix only what is proven to help.
 - **점검** — 자동 실행 프로그램과 설정을 살펴봐요. 프로그램마다 ‘이게 뭐예요?’, ‘끄면 어떻게 돼요?’ 설명이 붙어 있어요 (111개).
 - **정리** — 임시 파일, Windows 업데이트 찌꺼기, 오류 보고서를 지워요. 일주일 넘은 파일만 지워요.
 - **진단 · 모니터** — CPU·메모리·디스크·온도를 재서 느려지는 원인을 순서대로 알려 줘요.
-- **한국어 / English** — 오른쪽 위 지구본 버튼으로 바꿔요.
+- **한국어 / English** — 왼쪽 메뉴 아래 지구본 버튼으로 바꿔요.
 
 <img src="images/game-report.png" alt="게임 리포트 화면" width="820">
 
@@ -76,6 +76,6 @@ CPU·GPU 온도와 게임 FPS는 Windows가 일반 프로그램에 알려 주지
 - **Check · Clean · Diagnose · Monitor** — startup programs with plain explanations, safe cleanup of old temporary files, and live measurements.
 - Never touches game files or processes (no anti-cheat issues), no "memory cleaners" or registry tweak packs, and no data leaves your PC except the update check.
 
-**Install:** download [`PCClean-win-Setup.exe`](https://github.com/haruna404/PCclean-Public/releases/latest/download/PCClean-win-Setup.exe) and run it (Windows 10/11, 64-bit, no admin rights needed). If SmartScreen appears, choose *More info → Run anyway* — the app is not code-signed yet. Switch the language with the globe button at the top right.
+**Install:** download [`PCClean-win-Setup.exe`](https://github.com/haruna404/PCclean-Public/releases/latest/download/PCClean-win-Setup.exe) and run it (Windows 10/11, 64-bit, no admin rights needed). If SmartScreen appears, choose *More info → Run anyway* — the app is not code-signed yet. Switch the language with the globe button at the bottom of the left menu.
 
 Questions and bug reports: [Issues](https://github.com/haruna404/PCclean-Public/issues).
