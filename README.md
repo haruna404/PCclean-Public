@@ -40,10 +40,11 @@ Find out why your games stutter — FPS and bottleneck reports, and one-click fi
 - 게임 파일과 게임 프로세스는 건드리지 않고, 게임에 코드를 넣지도 않아요. 그래서 안티치트와 부딪힐 일을 줄였어요.
 - 메모리 ‘청소’, 레지스트리 ‘튜닝 팩’처럼 효과가 확인되지 않은 기능은 일부러 넣지 않았어요.
 - 원클릭은 디스코드·OBS 같은 프로그램을 닫지 않고, 백신·드라이버는 어떤 기능도 건드리지 않아요.
-- 게임 기록과 리포트는 이 PC에만 저장되고, 내 PC 정보를 어디로 보내지 않아요.
+- 게임 기록과 리포트는 이 PC에만 저장돼요. 광고·사용 통계 수집은 없어요.
   인터넷은 이럴 때만 써요: 새 버전 확인과 업데이트 받기(자동 확인은 끌 수 있어요), 진단 탭에서 ‘Windows 업데이트에서 확인’을 누르면 드라이버 찾기,
   그리고 ‘인터넷 렉 재기’를 직접 켰을 때 게임 중에 공유기와 측정 주소로 보내는 작은 핑.
   드라이버 받는 곳·프로그램 검색·문제 알리기 버튼은 누르면 브라우저로 그 페이지를 열어 줄 뿐이에요.
+  자세한 내용: [PC클린이 다루는 정보](PRIVACY.md)
 
 ## 설치
 
@@ -53,6 +54,7 @@ Find out why your games stutter — FPS and bottleneck reports, and one-click fi
    아직 유료 코드 서명 인증서가 없어서 뜨는 창이에요. 다른 곳에서 받은 파일이면 실행하지 마세요.
 
 **업데이트:** 새 버전이 나오면 프로그램 위쪽에 알림이 떠요. ‘업데이트’를 누르면 바뀐 부분만 받아요.
+**베타:** 새 기능을 먼저 써 보고 싶으면 설정 › 업데이트 › ‘베타 버전도 받기’를 켜요. 처음엔 꺼져 있어요.
 **제거:** Windows 설정 → 앱 → 설치된 앱 → PC클린 → 제거.
 
 ## 측정 도우미 (선택)
@@ -91,8 +93,8 @@ CPU·GPU 온도와 게임 FPS는 Windows가 일반 프로그램에 알려 주지
 - **Easy to read** — the Boost tab is split into Game report, Records and Boost settings. Point at the FPS graph for a day's numbers; the History tab starts with three counts (applied, undone, turned back on).
 - **PC health** — battery wear, SSD life left and sudden shutdowns in the last 30 days.
 - **Check · Clean · Diagnose · Monitor** — startup programs with plain explanations, safe cleanup of old temporary files, and live measurements.
-- Never touches game files or processes and injects nothing (so anti-cheat trouble is unlikely), no "memory cleaners" or registry tweak packs. Reports stay on your PC. PCClean only goes online to check for and download updates (the check can be turned off), to search Windows Update for drivers when you press ‘Check Windows Update’, and — only if you turn it on — to send small pings to your router and a test address during games; driver, search and report buttons just open a page in your browser.
+- Never touches game files or processes and injects nothing (so anti-cheat trouble is unlikely), no "memory cleaners" or registry tweak packs. Reports stay on your PC. PCClean only goes online to check for and download updates (the check can be turned off), to search Windows Update for drivers when you press ‘Check Windows Update’, and — only if you turn it on — to send small pings to your router and a test address during games; driver, search and report buttons just open a page in your browser. Details: [what PCClean handles](PRIVACY.md).
 
-**Install:** download [`PCClean-win-Setup.exe`](https://github.com/haruna404/PCclean-Public/releases/latest/download/PCClean-win-Setup.exe) and run it (Windows 10/11, 64-bit, no admin rights needed). If SmartScreen appears, make sure the file came from this page, then choose *More info → Run anyway* — the app is not code-signed yet. Switch the language with the globe button at the bottom of the left menu.
+**Install:** download [`PCClean-win-Setup.exe`](https://github.com/haruna404/PCclean-Public/releases/latest/download/PCClean-win-Setup.exe) and run it (Windows 10/11, 64-bit, no admin rights needed). If SmartScreen appears, make sure the file came from this page, then choose *More info → Run anyway* — the app is not code-signed yet. Want new things first? Settings › Update › *Get beta versions too* (off by default). Switch the language with the globe button at the bottom of the left menu.
 
 Questions and bug reports: [Issues](https://github.com/haruna404/PCclean-Public/issues).
