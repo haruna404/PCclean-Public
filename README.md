@@ -18,21 +18,22 @@ Find out why your games stutter — FPS and bottleneck reports, and one-click fi
 
 ## 이런 프로그램이에요
 
+- **2.0 새 화면** — 은은한 금속 느낌의 카드와 큰 숫자. 첫 화면 ‘홈’에서 원클릭 최적화, 지금 게임할 준비가 됐는지 보여 주는 **게임 준비도(0~100)**, 최근에 한 게임 3개를 게임마다 다른 색 카드로 한눈에 봐요. 카드를 누르면 그 게임 리포트가 열려요.
 - **게임 리포트** — 한 판이 끝나면 평균 FPS·1% 최저·끊김 횟수·CPU·그래픽·온도를 그래프로 보여 주고, 무엇이 발목을 잡았는지(병목) 알려 줘요.
 - **최적화 전후 비교** — 같은 게임의 지난 판과 나란히 놓고 “평균 FPS 78 → 92”처럼 숫자로 보여 줘요. 정말 빨라졌는지 바로 알 수 있어요.
-- **원클릭** — 버튼 한 번이면 10초 동안 설정·시작 프로그램·지금 CPU를 먹는 프로그램·지난 게임 리포트를 살펴보고, 고칠 것과 직접 하면 좋은 것을 나눠 보여 줘요. 고친 건 **한 번에 되돌릴 수 있어요.**
+- **원클릭** — 버튼 한 번이면 10초 동안 설정·시작 프로그램·지금 CPU를 먹는 프로그램·지난 게임 리포트를 살펴보고, 고칠 것과 직접 하면 좋은 것을 나눠 보여 줘요. 바꾼 설정은 **한 번에 되돌릴 수 있어요.**
 - **렉 순간 기록 · 벤치마크** — 렉이 오면 Ctrl+F8을 눌러 두세요. 그 순간 FPS·CPU·그래픽·온도·핑이 어떻게 달라졌는지 보여 줘요. Ctrl+F9 벤치마크는 정해진 시간만 재서 같은 길이로 비교해요.
 - **인터넷 렉인지 PC 렉인지 (켜는 사람만)** — 게임 중에 공유기와 측정 주소로 작은 핑을 보내서, 렉이 인터넷 쪽인지 PC 쪽인지 가늠하게 도와줘요.
 - **게임 부스트** — 게임이 켜지면 전원 모드를 최고 성능으로 바꾸고 골라 둔 프로그램을 닫았다가, 게임이 꺼지면 원래대로 돌려요. 게임마다 설정을 다르게 정할 수 있고, 게임 전에 PC 상태를 한눈에 점검하고, 게임별 플레이 시간도 보여 줘요.
 - **오래 쓸수록 쓸모 있게** — 게임별 FPS를 7일·30일·90일 그래프로 보고, 그 무렵 PC에 바뀐 것(Windows 업데이트·그래픽 드라이버·PC클린이 바꾼 것)을 같이 보여 줘요. 게임 기록은 엑셀(CSV)로, 리포트와 설정은 파일로 꺼내 둘 수 있어요. 게임하면서 숫자를 보는 작은 미니 모니터도 있어요.
-- **한눈에 보이게** — 게임 부스트 탭은 ‘게임 리포트 · 기록 · 변화 · 부스트 설정’ 세 칸으로 나뉘어 있어요. 성능 그래프에 마우스를 올리면 그날 숫자가 뜨고, 기록 탭은 ‘적용 중 · 되돌림 · 다시 켜짐’ 숫자 세 개로 시작해요.
+- **한눈에 보이게** — 왼쪽 메뉴는 홈 · 게임 · PC 관리 · 기록 · 설정 다섯 개예요. 점검·정리·진단·모니터는 ‘PC 관리’ 안에 모여 있어요. 게임 화면은 ‘게임 리포트 · 기록 · 변화 · 부스트 설정’ 세 칸으로 나뉘고, 성능 그래프에 마우스를 올리면 그날 숫자가 떠요. 라이트·다크·블랙 세 가지 모드가 있어요.
 - **PC 건강** — 배터리가 얼마나 닳았는지, SSD 남은 수명, 최근 30일 동안 갑자기 꺼진 기록을 보여 줘요.
 - **점검** — 자동 실행 프로그램과 설정을 살펴봐요. 프로그램마다 ‘이게 뭐예요?’, ‘끄면 어떻게 돼요?’ 설명이 붙어 있어요 (111개).
 - **정리** — 임시 파일, Windows 업데이트 찌꺼기, 오류 보고서를 지워요. 일주일 넘은 파일만 지워요.
 - **진단 · 모니터** — CPU·메모리·디스크·온도를 재서 느려지는 원인을 순서대로 알려 줘요.
 - **한국어 / English** — 왼쪽 메뉴 아래 지구본 버튼으로 바꿔요.
 
-<img src="images/oneclick.png" alt="PC클린 원클릭 화면" width="820">
+<img src="images/oneclick.png" alt="PC클린 홈 화면" width="820">
 
 ## 안전하게 만들었어요
 
@@ -83,14 +84,15 @@ CPU·GPU 온도와 게임 FPS는 Windows가 일반 프로그램에 알려 주지
 
 <img src="images/english.png" alt="PCClean in English" width="820">
 
+- **A new look in 2.0** — brushed-metal cards and big numbers. Home shows one-click optimization, a **game readiness score (0–100)** and your three latest games as coloured cards; click one to open its report.
 - **Game reports** — average FPS, 1% low, stutters, CPU, GPU, temperatures and the bottleneck, after every match.
 - **Before / after** — puts a match next to your last one of the same game (“average FPS 78 → 92”), so you can see whether it really got faster.
-- **One-click** — looks at settings, startup programs, busy programs and your last game report, then fixes the ticked items. *Undo all* puts them back.
+- **One-click** — looks at settings, startup programs, busy programs and your last game report, then fixes the ticked items. *Undo all* puts the settings back.
 - **Lag moments · benchmark** — press Ctrl+F8 when it lags to see how FPS, CPU, GPU, temperatures and ping changed at that moment; Ctrl+F9 runs a fixed-length benchmark for fair comparisons.
 - **Internet lag or PC lag (opt-in)** — small pings to your router and a test address during games help you tell whether the lag came from the internet.
 - **Game boost** — best-performance power mode and closing chosen apps while a game runs, restored when it ends. Each game can have its own settings; a quick check before you play and play time per game.
 - **For long-time use** — each game's FPS over 7, 30 or 90 days, next to what changed on the PC around then (Windows updates, graphics drivers, PCClean changes). Export games to Excel (CSV), save reports and settings to files, and watch the numbers in a small mini monitor while you play.
-- **Easy to read** — the Boost tab is split into Game report, Records and Boost settings. Point at the FPS graph for a day's numbers; the History tab starts with three counts (applied, undone, turned back on).
+- **Easy to read** — five menu items: Home, Games, PC care, History and Settings (Check, Clean, Diagnose and Monitor are under PC care). The Games page is split into Game report, Records and Boost settings; point at the FPS graph for a day's numbers. Light, Dark and Black modes.
 - **PC health** — battery wear, SSD life left and sudden shutdowns in the last 30 days.
 - **Check · Clean · Diagnose · Monitor** — startup programs with plain explanations, safe cleanup of old temporary files, and live measurements.
 - Never touches game files or processes and injects nothing (so anti-cheat trouble is unlikely), no "memory cleaners" or registry tweak packs. Reports stay on your PC. PCClean only goes online to check for and download updates (the check can be turned off), to search Windows Update for drivers when you press ‘Check Windows Update’, and — only if you turn it on — to send small pings to your router and a test address during games; driver, search and report buttons just open a page in your browser. Details: [what PCClean handles](PRIVACY.md).
